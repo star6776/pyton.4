@@ -1,0 +1,17 @@
+1
+num = int(input("Введите целлое число:"))
+if num < 0:
+    result = abc(num)
+    print(f"Преобразованное число: {result}")
+elif num == 0:
+    result = 1
+    print(f"Преобразованное число: {result}")
+else: 
+    print(f"Число: {num}")
+
+2
+text = input("Введите произвольную строку: ")
+if '.' in text or ',' in text:
+    print(True)
+else: 
+    print(False)
